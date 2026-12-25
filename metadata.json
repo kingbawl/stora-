@@ -1,0 +1,6 @@
+{
+  "name": "Stora",
+  "description": "Mini-storefront and WhatsApp-style product catalog for DM and social media sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
